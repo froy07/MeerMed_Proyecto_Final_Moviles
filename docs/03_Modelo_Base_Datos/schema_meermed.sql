@@ -2,8 +2,8 @@
 -- Proyecto: MeerMed - Control de Medicamentos y Tomas (Room / SQLite)
 -- Materia: ISW211 - Programación de Dispositivos Móviles
 -- Integrantes del equipo:
-> - Leonel Baruch Bautista Jiménez
-> - Froylán Méndez García 
+-- Leonel Baruch Bautista Jiménez
+-- Froylán Méndez García 
 -- =============================================================================
 
 -- Tabla 1: medicamentos
