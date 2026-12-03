@@ -38,3 +38,5 @@ El olvido de las dosis de medicamentos y la confusión visual entre cajas o comp
 2. **Pantalla 2 — Formulario de Agregar / Editar:** Validaciones en tiempo real (`TextInputLayout.setError`), cámara integrada y selección desde galería con vista previa y opción para quitar foto, selector de frecuencia (Chips 6h/8h/12h/24h o custom) y selector de hora base (`TimePickerDialog`).
 3. **Pantalla 3 — Mis Medicamentos:** Catálogo completo con conteo, botón directo para agregar, buscador en tiempo real con botón de limpieza, notas visibles, `MaterialSwitch` con etiqueta de estado (**Activo/Inactivo**) y opciones para editar o eliminar con diálogo de confirmación.
 4. **Pantalla 4 — Historial y Cumplimiento Semanal:** Registro cronológico de todos los eventos marcados, estado vacío informativo y tarjeta destacada con el cálculo dinámico del porcentaje de cumplimiento semanal (últimos 7 días).
+
+Link Git: https://github.com/froy07/MeerMed_Proyecto_Final_Moviles
