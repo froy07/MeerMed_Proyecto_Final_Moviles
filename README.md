@@ -4,7 +4,7 @@
 > **Institución:** Universidad Popular Autónoma del Estado de Puebla (UPAEP)  
 > **Integrantes del Equipo:**  
 > - Leonel Baruch Bautista Jiménez
-> - Froylan Mendez  
+> - Froylán Méndez García 
 
 ---
 
