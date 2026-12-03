@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Identidad MeerMed (Suricatas) -->
+    <color name="color_primary">#1D3557</color>       <!-- Azul Marino Profundo -->
+    <color name="color_secondary">#87B37A</color>     <!-- Verde Salvia -->
+    <color name="color_tertiary">#E86A42</color>      <!-- Naranja Coral -->
+    <color name="color_background">#F8F4E9</color>    <!-- Crema Cálido -->
+    <color name="color_surface">#FFFFFF</color>       <!-- Blanco Puro -->
+    <color name="color_error">#D64545</color>         <!-- Rojo Suave -->
+    <color name="color_text_secondary">#475569</color> <!-- Texto Secundario -->
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Alias útiles para estado de tomas -->
+    <color name="color_tomada">#87B37A</color>
+    <color name="color_pospuesta">#E86A42</color>
+    <color name="color_omitida">#D64545</color>
+</resources>

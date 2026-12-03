@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="6dp"
+    app:cardBackgroundColor="@color/color_surface"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    app:strokeColor="#E0E0E0"
+    app:strokeWidth="1dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <!-- Miniatura foto medicamento -->
+        <ImageView
+            android:id="@+id/ivMedicamentoFoto"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:background="@drawable/bg_photo_placeholder"
+            android:contentDescription="@string/app_name"
+            android:padding="4dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_medication_placeholder"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Hora programada -->
+        <TextView
+            android:id="@+id/tvHoraProgramada"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:drawablePadding="4dp"
+            android:textAppearance="@style/TextAppearance.Material3.LabelLarge"
+            android:textColor="@color/color_primary"
+            android:textStyle="bold"
+            app:drawableStartCompat="@drawable/ic_schedule"
+            app:drawableTint="@color/color_primary"
+            app:layout_constraintStart_toEndOf="@+id/ivMedicamentoFoto"
+            app:layout_constraintTop_toTopOf="@+id/ivMedicamentoFoto"
+            tools:text="08:00" />
+
+        <!-- Último estado registrado hoy para esta toma -->
+        <TextView
+            android:id="@+id/tvEstadoHoy"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:textAppearance="@style/TextAppearance.Material3.LabelSmall"
+            android:textStyle="bold"
+            android:visibility="gone"
+            app:layout_constraintBaseline_toBaselineOf="@+id/tvHoraProgramada"
+            app:layout_constraintStart_toEndOf="@+id/tvHoraProgramada"
+            tools:text="· TOMADA"
+            tools:textColor="@color/color_tomada"
+            tools:visibility="visible" />
+
+        <!-- Nombre medicamento -->
+        <TextView
+            android:id="@+id/tvNombreMedicamento"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textAppearance="@style/TextAppearance.Material3.TitleMedium"
+            android:textColor="@color/color_primary"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/ivMedicamentoFoto"
+            app:layout_constraintTop_toBottomOf="@+id/tvHoraProgramada"
+            tools:text="Paracetamol" />
+
+        <!-- Dosis -->
+        <TextView
+            android:id="@+id/tvDosis"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="2dp"
+            android:textAppearance="@style/TextAppearance.Material3.BodyMedium"
+            android:textColor="@color/color_text_secondary"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/ivMedicamentoFoto"
+            app:layout_constraintTop_toBottomOf="@+id/tvNombreMedicamento"
+            tools:text="500 mg" />
+
+        <!-- Progreso en días del tratamiento -->
+        <TextView
+            android:id="@+id/tvDiaTratamiento"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="2dp"
+            android:textAppearance="@style/TextAppearance.Material3.LabelMedium"
+            android:textColor="@color/color_tertiary"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/ivMedicamentoFoto"
+            app:layout_constraintTop_toBottomOf="@+id/tvDosis"
+            tools:text="Día 2 de 7 · Mañana, 08:00" />
+
+        <androidx.constraintlayout.widget.Barrier
+            android:id="@+id/barrierHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:barrierDirection="bottom"
+            app:constraint_referenced_ids="ivMedicamentoFoto,tvDiaTratamiento" />
+
+        <!-- Botones de acción: Tomada, Posponer, Omitida -->
+        <LinearLayout
+            android:id="@+id/layoutBotones"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="end"
+            android:orientation="horizontal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/barrierHeader">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTomada"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_marginEnd="4dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/color_secondary"
+                android:text="@string/action_tomada"
+                android:textColor="@color/color_surface"
+                android:textSize="11sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPosponer"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_marginEnd="4dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/color_tertiary"
+                android:text="@string/action_posponer"
+                android:textColor="@color/color_surface"
+                android:textSize="11sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnOmitida"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/color_error"
+                android:text="@string/action_omitida"
+                android:textColor="@color/color_surface"
+                android:textSize="11sp" />
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

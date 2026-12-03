@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="6dp"
+    app:cardBackgroundColor="@color/color_surface"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    app:strokeColor="#E0E0E0"
+    app:strokeWidth="1dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <!-- Miniatura foto -->
+        <ImageView
+            android:id="@+id/ivFotoMed"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:background="@drawable/bg_photo_placeholder"
+            android:contentDescription="@string/app_name"
+            android:padding="4dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_medication_placeholder"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Nombre -->
+        <TextView
+            android:id="@+id/tvNombre"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textAppearance="@style/TextAppearance.Material3.TitleMedium"
+            android:textColor="@color/color_primary"
+            app:layout_constraintEnd_toStartOf="@+id/switchActivo"
+            app:layout_constraintStart_toEndOf="@+id/ivFotoMed"
+            app:layout_constraintTop_toTopOf="@+id/ivFotoMed"
+            tools:text="Paracetamol" />
+
+        <!-- Dosis y frecuencia -->
+        <TextView
+            android:id="@+id/tvDosisFrecuencia"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="2dp"
+            android:textAppearance="@style/TextAppearance.Material3.BodySmall"
+            android:textColor="@color/color_text_secondary"
+            app:layout_constraintEnd_toStartOf="@+id/switchActivo"
+            app:layout_constraintStart_toEndOf="@+id/ivFotoMed"
+            app:layout_constraintTop_toBottomOf="@+id/tvNombre"
+            tools:text="500 mg · cada 8h" />
+
+        <!-- Hora inicio -->
+        <TextView
+            android:id="@+id/tvHoraInicio"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="2dp"
+            android:textAppearance="@style/TextAppearance.Material3.BodySmall"
+            android:textColor="@color/color_text_secondary"
+            app:layout_constraintEnd_toStartOf="@+id/switchActivo"
+            app:layout_constraintStart_toEndOf="@+id/ivFotoMed"
+            app:layout_constraintTop_toBottomOf="@+id/tvDosisFrecuencia"
+            tools:text="Desde las 08:00" />
+
+        <!-- Notas opcionales -->
+        <TextView
+            android:id="@+id/tvNotas"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="4dp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textAppearance="@style/TextAppearance.Material3.BodySmall"
+            android:textColor="@color/color_text_secondary"
+            android:textStyle="italic"
+            android:visibility="gone"
+            app:layout_constraintEnd_toStartOf="@+id/switchActivo"
+            app:layout_constraintStart_toEndOf="@+id/ivFotoMed"
+            app:layout_constraintTop_toBottomOf="@+id/tvHoraInicio"
+            tools:text="Tomar después de los alimentos"
+            tools:visibility="visible" />
+
+        <!-- Switch Activo / Inactivo -->
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/switchActivo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/ivFotoMed" />
+
+        <TextView
+            android:id="@+id/tvEstadoSwitch"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/estado_switch_activo"
+            android:textAppearance="@style/TextAppearance.Material3.LabelSmall"
+            android:textColor="@color/color_text_secondary"
+            app:layout_constraintEnd_toEndOf="@+id/switchActivo"
+            app:layout_constraintStart_toStartOf="@+id/switchActivo"
+            app:layout_constraintTop_toBottomOf="@+id/switchActivo" />
+
+        <!-- Botones Editar / Eliminar -->
+        <LinearLayout
+            android:id="@+id/layoutAccionesMed"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="end"
+            android:orientation="horizontal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvNotas"
+            app:layout_goneMarginTop="10dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEditar"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:layout_marginEnd="8dp"
+                android:text="@string/action_editar"
+                android:textSize="12sp"
+                app:strokeColor="@color/color_primary"
+                app:strokeWidth="1dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEliminar"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="@string/action_eliminar"
+                android:textColor="@color/color_error"
+                android:textSize="12sp"
+                app:strokeColor="@color/color_error"
+                app:strokeWidth="1dp" />
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

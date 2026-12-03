@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MeerMed</string>
+
+    <!-- Navegación -->
+    <string name="nav_hoy">Hoy</string>
+    <string name="nav_medicamentos">Medicamentos</string>
+    <string name="nav_historial">Historial</string>
+
+    <!-- Encabezados y títulos -->
+    <string name="title_hoy">Tomas de Hoy</string>
+    <string name="title_medicamentos">Mis Medicamentos</string>
+    <string name="title_historial">Historial y Cumplimiento</string>
+    <string name="title_agregar_medicamento">Agregar Medicamento</string>
+    <string name="title_editar_medicamento">Editar Medicamento</string>
+    <string name="subtitulo_sin_tomas_hoy">Sin dosis programadas para hoy</string>
+    <string name="formato_conteo_tomas_hoy_singular">%1$d toma programada</string>
+    <string name="formato_conteo_tomas_hoy_plural">%1$d tomas programadas</string>
+    <string name="formato_conteo_meds_singular">%1$d medicamento registrado</string>
+    <string name="formato_conteo_meds_plural">%1$d medicamentos registrados</string>
+
+    <!-- Microcopy de Suricata -->
+    <string name="suricata_empty_state">Tu suricata está tranquila. No tienes tomas pendientes por ahora.</string>
+    <string name="suricata_notification_title">¡Alerta de tu suricata!</string>
+    <string name="suricata_notification_body">Es hora de tu dosis de %1$s (%2$s).</string>
+    <string name="suricata_pospuesta_snack">Toma pospuesta 15 minutos. Tu suricata te volverá a avisar.</string>
+    <string name="empty_medicamentos">Aún no tienes medicamentos registrados. Agrega el primero para comenzar tus recordatorios.</string>
+    <string name="empty_medicamentos_busqueda">No se encontraron medicamentos con ese nombre.</string>
+    <string name="empty_historial">Aún no hay tomas registradas en el historial. Marca una toma en la pestaña Hoy para ver tu progreso.</string>
+
+    <!-- Acciones y Botones -->
+    <string name="action_tomada">Tomada</string>
+    <string name="action_posponer">Posponer</string>
+    <string name="action_omitida">Omitida</string>
+    <string name="action_guardar">Guardar</string>
+    <string name="action_tomar_foto">Tomar Foto</string>
+    <string name="action_subir_imagen">Subir Imagen</string>
+    <string name="action_quitar_foto">Quitar</string>
+    <string name="action_agregar">Agregar</string>
+    <string name="action_agregar_medicamento">Agregar Medicamento</string>
+    <string name="action_editar">Editar</string>
+    <string name="action_eliminar">Eliminar</string>
+    <string name="action_cancelar">Cancelar</string>
+    <string name="action_confirmar">Confirmar</string>
+
+    <!-- Formulario -->
+    <string name="label_nombre">Nombre del medicamento</string>
+    <string name="label_dosis">Dosis (ej. 500 mg, 1 tableta)</string>
+    <string name="label_frecuencia">Frecuencia (horas)</string>
+    <string name="label_duracion_dias">Duración del tratamiento (días)</string>
+    <string name="label_hora_inicio">Hora de inicio</string>
+    <string name="label_notas">Notas adicionales (opcional)</string>
+    <string name="hint_buscar_medicamento">Buscar medicamento...</string>
+    <string name="error_campo_requerido">Este campo es obligatorio</string>
+    <string name="error_frecuencia_invalida">La frecuencia debe ser mayor a 0 horas</string>
+    <string name="error_duracion_invalida">La duración debe ser mayor a 0 días</string>
+
+    <!-- Historial -->
+    <string name="label_cumplimiento_semanal">Cumplimiento Semanal</string>
+    <string name="format_porcentaje">%1$d%%</string>
+
+    <!-- Diálogos -->
+    <string name="dialog_eliminar_titulo">¿Eliminar medicamento?</string>
+    <string name="dialog_eliminar_mensaje">Esta acción eliminará el medicamento y sus alarmas pendientes.</string>
+    <string name="permiso_alarma_exacta_titulo">Activar alarmas exactas</string>
+    <string name="permiso_alarma_exacta_mensaje">Para que los recordatorios suenen exactamente a su hora en Android 12 o superior, permite "Alarmas y recordatorios" para MeerMed.</string>
+    <string name="action_configurar">Configurar</string>
+
+    <!-- Chips de frecuencia y duración -->
+    <string name="chip_6h">Cada 6h</string>
+    <string name="chip_8h">Cada 8h</string>
+    <string name="chip_12h">Cada 12h</string>
+    <string name="chip_24h">Cada 24h</string>
+    <string name="hint_frecuencia_custom">Frecuencia personalizada</string>
+    <string name="suffix_horas">hrs</string>
+
+    <string name="chip_3d">3 días</string>
+    <string name="chip_5d">5 días</string>
+    <string name="chip_7d">7 días</string>
+    <string name="chip_14d">14 días</string>
+    <string name="chip_30d">30 días</string>
+    <string name="hint_duracion_custom">Duración personalizada</string>
+    <string name="suffix_dias">días</string>
+    <string name="formato_preview_tarjetas">Se generarán %1$d %2$s de toma en %3$d %4$s (cada %5$dh)</string>
+
+    <!-- Filtros y tarjetas de tratamiento -->
+    <string name="filtro_tratamiento">Tratamiento (Todas)</string>
+    <string name="filtro_solo_hoy">Solo Hoy</string>
+    <string name="subtitulo_sin_tomas_tratamiento">Sin dosis programadas</string>
+    <string name="formato_conteo_tarjetas_singular">%1$d tarjeta programada</string>
+    <string name="formato_conteo_tarjetas_plural">%1$d tarjetas programadas</string>
+    <string name="formato_dia_tratamiento">Día %1$d de %2$d · %3$s</string>
+    <string name="formato_frecuencia_duracion">%1$s · cada %2$dh · %3$d %4$s</string>
+
+    <!-- Estado de tomas -->
+    <string name="estado_tomada">TOMADA</string>
+    <string name="estado_pospuesta">POSPUESTA</string>
+    <string name="estado_omitida">OMITIDA</string>
+    <string name="estado_switch_activo">Activo</string>
+    <string name="estado_switch_inactivo">Inactivo</string>
+
+    <!-- Formato de hora y frecuencia -->
+    <string name="formato_frecuencia">%1$s mg · cada %2$dh</string>
+    <string name="formato_desde_hora">Desde las %1$s</string>
+    <string name="formato_conteo_tomas">%1$d de %2$d tomas</string>
+
+    <!-- Notificación -->
+    <string name="notif_channel_name">Recordatorios MeerMed</string>
+    <string name="notif_channel_description">Notificaciones de toma de medicamentos</string>
+
+    <!-- Misc -->
+    <string name="seleccionar_hora">Seleccionar hora</string>
+    <string name="foto_no_disponible">Foto no disponible</string>
+</resources>

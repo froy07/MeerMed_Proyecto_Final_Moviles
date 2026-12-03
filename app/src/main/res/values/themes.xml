@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MeerMed" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/color_primary</item>
+        <item name="colorSecondary">@color/color_secondary</item>
+        <item name="colorTertiary">@color/color_tertiary</item>
+        <item name="android:colorBackground">@color/color_background</item>
+        <item name="colorSurface">@color/color_surface</item>
+        <item name="colorError">@color/color_error</item>
+        <item name="colorOnPrimary">@color/color_surface</item>
+        <item name="colorOnSecondary">@color/color_surface</item>
+        <item name="colorOnTertiary">@color/color_surface</item>
+        <item name="colorOnBackground">@color/color_primary</item>
+        <item name="colorOnSurface">@color/color_primary</item>
+    </style>
+
+    <style name="Theme.MeerMed" parent="Base.Theme.MeerMed" />
+</resources>
