@@ -2,6 +2,7 @@
 
 > **Materia:** ISW211 - Programación de Dispositivos Móviles  
 > **Institución:** Universidad Popular Autónoma del Estado de Puebla (UPAEP)  
+> **Repositorio en GitHub:** [https://github.com/froy07/ProyectoFinalDispositivosMoviles](https://github.com/froy07/ProyectoFinalDispositivosMoviles)  
 > **Integrantes del Equipo:**  
 > - Leonel Baruch Bautista Jiménez
 > - Froylán Méndez García 
